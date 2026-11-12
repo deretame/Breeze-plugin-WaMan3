@@ -6,7 +6,7 @@
 
 ## 文档
 
-插件开发文档：[https://deretame.github.io/plugin-dev-docs/](https://deretame.github.io/plugin-dev-docs/)
+插件开发文档：[https://breeze-project-org.github.io/plugin-dev-docs/](https://breeze-project-org.github.io/plugin-dev-docs/)
 
 ## 已导出的 fnPath
 
