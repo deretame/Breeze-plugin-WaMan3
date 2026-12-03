@@ -1,7 +1,7 @@
 {
   "name": "蛙漫3",
   "uuid": "4471434f-c73a-4dd3-b414-a6a53777d8e0",
-  "iconUrl": "https://manwa.wang/template/wap/32/images/top_icon.png",
+  "iconUrl": "https://raw.githubusercontent.com/deretame/Breeze-plugin-WaMan3/main/assets/icon.png",
   "describe": "蛙漫插件",
   "version": "0.1.0",
   "home": "https://github.com/deretame/Breeze-plugin-WaMan3",
