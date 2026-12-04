@@ -5,7 +5,7 @@ export function buildPluginInfo(): InfoContract {
   return {
     name: "蛙漫3",
     uuid: PLUGIN_ID,
-    iconUrl: "https://manwa.wang/template/wap/32/images/top_icon.png",
+    iconUrl: "https://raw.githubusercontent.com/deretame/Breeze-plugin-WaMan3/main/assets/icon.png",
     describe: "蛙漫插件",
     version: "0.1.0",
     home: "https://github.com/deretame/Breeze-plugin-WaMan3",
